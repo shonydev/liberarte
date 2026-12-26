@@ -1,0 +1,6 @@
+{
+  "name": "Liberarte",
+  "description": "Librería online PWA en Chile con catálogo en dos columnas, precios en CLP, carrito y pasarela de pago local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
